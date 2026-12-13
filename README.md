@@ -2,6 +2,14 @@
 
 Zedu is a cross-platform collaboration system that consolidates messaging, channels, calls, file sharing, search, and AI coworkers into a unified workspace. It is designed to eliminate fragmentation across tools, reduce context switching, and enable teams to collaborate in real time with intelligent assistance and consistent performance across Web, Mobile, and Desktop.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Overview
 
 Modern teams depend on multiple disconnected tools: chat apps, conferencing tools, wikis, file sharing apps, and standalone AI assistants. This creates inefficiency and loss of context. Zedu provides a single, structured environment where users, teams, and AI colleagues can work together seamlessly.
